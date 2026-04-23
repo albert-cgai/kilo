@@ -5,6 +5,8 @@ Kilo is a small text editor in less than 1K lines of code (counted with cloc).
 
 A screencast is available here: https://asciinema.org/a/90r2i9bq8po03nazhqtsifksb
 
+test test test
+
 Usage: kilo `<filename>`
 
 Keys:
